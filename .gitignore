@@ -1,0 +1,10 @@
+.DS_Store
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*.task
+*.pt
+hand_properties.json
+resposta.mp3

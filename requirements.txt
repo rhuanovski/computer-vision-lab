@@ -1,0 +1,9 @@
+google-genai
+mediapipe
+numpy
+opencv-python
+Pillow
+python-dotenv
+SpeechRecognition
+ultralytics
+edge-tts
